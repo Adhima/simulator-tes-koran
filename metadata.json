@@ -1,0 +1,6 @@
+{
+  "name": "Simulator Tes Koran & Pauli Interaktif",
+  "description": "Aplikasi simulator & latihan Tes Koran (Kraepelin/Pauli) interaktif dengan custom waktu kolom, analisis grafik kurva kerja, ketelitian, kecepatan, dan evaluasi hasil psikotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
